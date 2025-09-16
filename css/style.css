@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(236, 231, 231);
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+    text-transform: inherit;
+    text-align: justify;
+    
+}
+
+nav a{
+    margin-right: 8px;
+}
+
+a{
+    
+    text-decoration: none;
+color: black;
+    
+}
+
+
+
+header{
+    background-color: rgba(245, 94, 94, 0.459);
+    width: 100%;
+    padding: 15px 0;
+    height: 50%;
+}
+
+
+a:hover{
+    transition: ease;
+    background-color: rgb(131, 170, 241);
+    transition-duration: 0.7s;
+    padding: 0px 4px;
+}
+
+a:active{
+    transition: ease;
+    background-color: rgb(131, 170, 241);
+    transition-duration: 0.7s;
+    padding: 0px 4px;
+    border-radius: 4px;
+}
+
+.foto-robo img{
+    width: 360px;
+    border-image: 11px;
+
+}
+
+.universal_robots img{
+    width: 360px;
+    height: 340px;
+    border-radius: 16px;
+}
